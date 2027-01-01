@@ -29,7 +29,7 @@ BRAND_ROOT=/path/to/brand npm run sync:brand
 ## Deploy
 
 Self-hosted on the shared k3s cluster — **felixgeelhaar.de** (Traefik
-ingress, cert-manager TLS). See `deploy/k3s/site.yaml`.
+ingress, cert-manager TLS). See `deploy/k3s/site.yaml` and `deploy/k3s/site-ingress.yaml`.
 
 Ship a new version:
 
